@@ -1,4 +1,3 @@
-// ...existing code...
 # SW Prendas Suntuosas
 
 UMSA - Informática | Univ: Erick Fernando Poma Condori
@@ -30,15 +29,3 @@ Sistema web para la gestión automatizada de inventarios. Controla el flujo de m
 ## Uso / Credenciales de prueba
 - admin / 000  
 - vendedor1 / 0000
-
-## Estructura sugerida
-- app/      (controladores, modelos, vistas)  
-- public/   (entrada pública, assets)  
-- config/   (configuración de DB y app)  
-- database/ (script SQL, migraciones, seeders)  
-
-## Contribuir
-- Abrir un issue o enviar un pull request con cambios claros y pruebas.
-
-## Licencia
-Indicar la licencia del proyecto (por ejemplo MIT) o dejar "Todos los derechos reservados" según corresponda.
