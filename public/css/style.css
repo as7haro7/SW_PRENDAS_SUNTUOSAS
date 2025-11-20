@@ -1,0 +1,24 @@
+/* ============================================
+ * public/css/style.css
+ * ============================================
+ */
+
+/* Gradiente principal para Navbar y Login */
+.bg-gradient-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Gradiente más suave para el fondo del body en login */
+.bg-gradient-primary-soft {
+    background: linear-gradient(135deg, #e0e4fc 0%, #e8e2f0 100%);
+}
+
+/* Ajustes para el sidebar activo */
+.sidebar .nav-link.active {
+    background-color: #667eea !important;
+    color: white !important;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #f0f0f0;
+}

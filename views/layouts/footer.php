@@ -1,0 +1,12 @@
+<?php
+// ============================================
+// views/layouts/footer.php
+// ============================================
+?>
+        </main>
+    </div> <!-- Cierra .d-flex -->
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" xintegrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
